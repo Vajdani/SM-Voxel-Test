@@ -1,0 +1,26 @@
+{
+	"groundMaterials": {
+		"width": 1024,
+		"height": 1024,
+		"textures": [
+			{
+				"name": "Grass",
+				"diffuse": "$GAME_DATA/Terrain/Textures/Ground/gnd_grass_dif.tga",
+				"asgMap": "$GAME_DATA/Terrain/Textures/Ground/gnd_grass_asg.tga",
+				"normalMap": "$GAME_DATA/Terrain/Textures/Ground/gnd_grass_nor.tga"
+			},
+			{
+				"name": "Stone",
+				"diffuse": "$GAME_DATA/Terrain/Textures/Ground/gnd_5_dif.tga",
+				"asgMap": "$GAME_DATA/Terrain/Textures/Ground/gnd_5_asg.tga",
+				"normalMap": "$GAME_DATA/Terrain/Textures/Ground/gnd_5_nor.tga"
+			},
+			{
+				"name": "Dirt",
+				"diffuse": "$GAME_DATA/Terrain/Textures/Ground/gnd_flat02_dif.tga",
+				"asgMap": "$GAME_DATA/Terrain/Textures/Ground/gnd_flat02_asg.tga",
+				"normalMap": "$GAME_DATA/Terrain/Textures/Ground/gnd_flat02_nor.tga"
+			}
+		]
+	}
+}

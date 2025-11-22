@@ -1,0 +1,16 @@
+{
+   "allow_add_mods" : true,
+   "custom_icons" : false,
+   "dependencies" : [
+      {
+         "fileId" : 3107290429,
+         "localId" : "f51045bd-3f94-476a-8053-55ba172d19a5",
+         "name" : "Manned Turret Pack"
+      }
+   ],
+   "description" : "This mod doesn't have a description",
+   "localId" : "1e3b8e7e-ecac-402a-ab0c-340ef29340bd",
+   "name" : "Voxel Test",
+   "type" : "Custom Game",
+   "version" : 0
+}
